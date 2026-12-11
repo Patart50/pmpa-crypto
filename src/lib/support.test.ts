@@ -11,7 +11,8 @@ describe('adresses de soutien', () => {
   });
 
   it('le QR code contient l’adresse affichée', () => {
-    for (const a of DONATION_ADDRESSES) expect(a.qr.endsWith(a.address)).toBe(true);
+    // Un URI « bitcoin:… » est lu puis refusé par des wallets : l'adresse seule (commun D-012).
+    for (const a of DONATION_ADDRESSES) expect(a.qr).toBe(a.address);
   });
 
   it('détecte une faute de frappe', () => {
