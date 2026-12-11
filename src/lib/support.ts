@@ -20,7 +20,7 @@ export interface DonationAddress {
   /** Réseaux et jetons acceptés, affichés sous l'adresse. */
   networks: string;
   address: string;
-  /** Contenu du QR code (URI de paiement quand le format est universel). */
+  /** Contenu du QR code : l'adresse seule, que tous les wallets acceptent (commun D-012). */
   qr: string;
   /** Avertissement affiché sous l'adresse. */
   warning: string;
@@ -32,7 +32,7 @@ export const DONATION_ADDRESSES: readonly DonationAddress[] = [
     label: 'Bitcoin',
     networks: 'Réseau Bitcoin uniquement (BTC)',
     address: 'bc1qd5j0yrrxp6wrk5ds0xne97hdrz5fvxjl8q22p4',
-    qr: 'bitcoin:bc1qd5j0yrrxp6wrk5ds0xne97hdrz5fvxjl8q22p4',
+    qr: 'bc1qd5j0yrrxp6wrk5ds0xne97hdrz5fvxjl8q22p4',
     warning: 'N’envoyez pas de BTC via Lightning ni de BTC « wrappés » sur un autre réseau.',
   },
   {

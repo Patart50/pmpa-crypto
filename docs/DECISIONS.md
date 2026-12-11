@@ -171,3 +171,6 @@ Version 1.0.0 : page « À propos et limites » dans l'outil (accessible depuis 
 
 ## D-055 ✅ Auteur et soutien
 Crédit « Arnaud (Patart50) » avec lien vers le profil GitHub, sans nom de famille : identifiable sans exposer publiquement l'identité complète d'un détenteur de crypto. Soutien discret : lien en pied de page et section dans « À propos », GitHub Sponsors et deux adresses dédiées aux dons (Bitcoin ; Ethereum et réseaux compatibles EVM, testée sur Arbitrum et Optimism), distinctes des wallets personnels. QR codes générés dans le navigateur (bibliothèque `qrcode`, aucun appel réseau). Les adresses sont vérifiées par un test (checksum bech32, format EVM) pour qu'une faute de frappe ne puisse pas être publiée. Données centralisées dans `src/lib/support.ts`, réutilisable dans les autres outils du programme.
+
+## D-056 ✅ QR code de don : l’adresse seule
+Constaté par Arnaud le 11 déc. 2026 dans tous les outils : le QR code Bitcoin (`bitcoin:bc1q…`, URI BIP21) est lu par son wallet BTC, puis refusé. Le QR contient désormais l’adresse seule, comme celui des réseaux EVM. Même correctif que commun-crypto v1.3.1 (commun D-012), source unique des adresses.
